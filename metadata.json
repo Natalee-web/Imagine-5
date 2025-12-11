@@ -1,0 +1,5 @@
+{
+  "name": "Imagine 5 - AI Sentiment Analysis",
+  "description": "A powerful, real-time sentiment analysis dashboard powered by Gemini 2.5 Flash. Analyze emotional tone, keywords, and overall sentiment with detailed data visualizations.",
+  "requestFramePermissions": []
+}
